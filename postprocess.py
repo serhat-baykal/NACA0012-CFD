@@ -48,6 +48,7 @@ SaveScreenshot(
 
 display.SetScalarBarVisibility(view, False)
 ColorBy(display, ("POINTS", "p"))
+GetScalarBar(GetColorTransferFunction("U"), view).Visibility = 0
 display.HideScalarBarIfNotNeeded(GetColorTransferFunction("U"), view)
 display.SetScalarBarVisibility(view, True)
 display.RescaleTransferFunctionToDataRange(True, False)
