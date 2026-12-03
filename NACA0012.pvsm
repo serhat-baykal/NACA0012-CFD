@@ -2877,14 +2877,15 @@
     </Proxy>
     <Proxy group="representations" type="ScalarBarWidgetRepresentation" id="629" servers="21">
       <Property name="Enabled" id="629.Enabled" number_of_elements="1">
-        <Element index="0" value="1"/>
+        <Element index="0" value="0"/>
         <Domain name="bool" id="629.Enabled.bool"/>
       </Property>
       <Property name="LockPosition" id="629.LockPosition" number_of_elements="1">
         <Element index="0" value="0"/>
         <Domain name="bool" id="629.LockPosition.bool"/>
       </Property>
-      <Property name="StickyVisible" id="629.StickyVisible">
+      <Property name="StickyVisible" id="629.StickyVisible" number_of_elements="1">
+        <Element index="0" value="0"/>
         <Domain name="bool" id="629.StickyVisible.bool"/>
       </Property>
       <Property name="UseNonCompositedRenderer" id="629.UseNonCompositedRenderer" number_of_elements="1">
@@ -3094,7 +3095,7 @@
         <Domain name="bool" id="629.UseCustomLabels.bool"/>
       </Property>
       <Property name="Visibility" id="629.Visibility" number_of_elements="1">
-        <Element index="0" value="1"/>
+        <Element index="0" value="0"/>
         <Domain name="bool" id="629.Visibility.bool"/>
       </Property>
       <Property name="WindowLocation" id="629.WindowLocation" number_of_elements="1">
@@ -3333,7 +3334,7 @@
         <Domain name="bool" id="657.Visibility.bool"/>
       </Property>
       <Property name="WindowLocation" id="657.WindowLocation" number_of_elements="1">
-        <Element index="0" value="5"/>
+        <Element index="0" value="2"/>
         <Domain name="enum" id="657.WindowLocation.enum">
           <Entry value="0" text="Any Location"/>
           <Entry value="1" text="Lower Left Corner"/>

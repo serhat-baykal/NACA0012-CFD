@@ -46,6 +46,7 @@ SaveScreenshot(
     ImageResolution=[1920, 1080]
 )
 
+display.SetScalarBarVisibility(view, False)
 ColorBy(display, ("POINTS", "p"))
 display.HideScalarBarIfNotNeeded(GetColorTransferFunction("U"), view)
 display.SetScalarBarVisibility(view, True)
